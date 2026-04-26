@@ -1,0 +1,57 @@
+body {
+    font-family: 'Poppins', sans-serif; /* Font stack with fallback */
+    background-color: #f0f4f8; /* Primary background */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center; 
+    background: linear-gradient(to right, #1e3c5c, #2c5282); 
+    color: #ffffff;
+    padding: 2rem;
+}
+
+h1, h2 {
+    text-align: center; 
+    text-transform: capitalize; 
+}
+
+
+.tagline {
+    font-style: italic; 
+    font-weight: 500;
+}
+
+
+main {
+    padding: 2rem;
+}
+
+
+section {
+    background-color: #ffffff;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+
+p {
+    line-height: 1.6; 
+}
+span {
+    color: #f9a826; 
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background-color: #1e3c5c;
+    color: #ffffff;
+    padding: 1rem;
+}
+a {
+    color: #f9a826;
+    text-decoration: none;
+}
