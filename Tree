@@ -1,0 +1,86 @@
+#include<iostream>
+using namespace std;
+class TNode{
+    public :
+    int data;
+    TNode *left;
+    TNode*Right;
+TNode(int data){
+    this->data=data;
+    left=right=NULL;
+};
+class BST{
+    privata :
+    TNode*root=NULL;
+
+public :
+void insert data(int data){
+    if(root==NULL){
+        root=new TNode(data);
+        return;
+    }
+    TNode*temp=root;
+    while(true){
+        if(temp->data>data){
+            if(temp->left==NULL){
+                temp->left=new TNode(data);
+                break;
+            }
+        }
+        temp=temp->left
+        else if(temp->data<data){
+            if(temp->right==NULL){
+                temp->rght=new TNode(data);
+                break;
+            }
+            temp=temp->right;
+        }
+        else{
+            break;
+        }
+    }
+    }
+    void display(){
+        inorder(root);
+    }
+    void inorder(TNode*root){
+        if(root==NULL){
+            return;
+        }
+        inorder(root->left);
+        cout<<root->data<<endl;
+        inorder(root->right);
+        }
+        void findMin(){
+            if(root==NULL){
+                cout<<"The Tree is empty";
+            }
+            TNode*temp==root;
+            while(temp->left!=NULL){
+                temp=temp->left;
+            }
+            cout<<" Minimum :"<<temp->data<<endl;
+        }
+        void findMax(){
+            if(root==NULL){
+                cout<<"The tree is Empty..";
+            }
+            TNode*temp=root;
+            while(temp->right!=NULL){
+                temp=temp->right;
+            }
+            cout<<" Maximum :"<<temp->data<<endl;
+        }
+    }
+};
+int main(){
+    BST bst;
+    bst.insert(8);
+    bst.insert(3);
+    bst.insert(9);
+    bst.insert(5);
+    bst.insert(4);
+    bst.display();
+    bst.findMin();
+    bst.findMax;
+}
